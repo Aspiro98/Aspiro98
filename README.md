@@ -15,13 +15,13 @@ Kills a tool-using agent mid-task and checks for repeated actions. With a journa
 Resume analysis, ATS scoring and interview preparation, cutting preparation time from about 40 minutes to under 10.  
 `Python` `Flask` `OpenAI API` `SQLite`
 
-### [Bookharbor: Online Book Marketplace](https://github.com/Aspiro98/Books-Management)
-A marketplace for buying and selling books, with listings, cart, checkout, order tracking and an admin dashboard.  
-`PHP` `Laravel`
-
 ### AI-Powered Learning Platform
 Personalized study roadmaps through a REST API. Redis caching cut average response time from about 4 s to 1.3 s.  
 `React` `Node.js` `Redis`
+
+### [Bookharbor: Online Book Marketplace](https://github.com/Aspiro98/Books-Management)
+A marketplace for buying and selling books, with listings, cart, checkout, order tracking and an admin dashboard.  
+`PHP` `Laravel`
 
 ## 🛠️ Tech Stack
 
